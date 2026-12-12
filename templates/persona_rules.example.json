@@ -1,0 +1,20 @@
+{
+  "persona_hints": {
+    "Talk/Player/": "Lời thoại hoặc lựa chọn của người chơi.",
+    "Talk/Guide/": "Hướng dẫn viên: thân thiện, rõ ràng, nhất quán xưng hô theo hợp đồng."
+  },
+  "content_hints": {
+    "String/": "Chuỗi tên hoặc nhãn: ưu tiên ngắn, nhất quán thuật ngữ; không thêm lời thoại.",
+    "LayoutMsg/": "Giao diện UI: ngắn gọn, rõ nút bấm và trạng thái.",
+    "System/": "Thông báo hệ thống: trung tính, giữ đúng số, đơn vị và điều kiện.",
+    "Dialog/": "Hộp thoại xác nhận / cảnh báo: phân biệt rõ lựa chọn đồng ý và hủy.",
+    "Talk": "Hội thoại: xác định người nói/nghe và vai từ ngữ cảnh; nhãn kề có thể là nhánh khác."
+  },
+  "style_checks": [
+    {
+      "prefix": "Talk/Elder/",
+      "forbidden_regex": "\\btớ\\b|(?:^|\\s)ạ(?=$|[.!?,…])",
+      "message": "Ví dụ rule: nhân vật vai trưởng lão không dùng 'tớ' hoặc kính ngữ 'ạ'"
+    }
+  ]
+}

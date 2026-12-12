@@ -1,0 +1,32 @@
+{
+  "persona_hints": {
+    "TalkNNpc_USen/B1_Bo/": "Lazy. Người nói xưng tớ, gọi người chơi là cậu. Giọng thân mật, không dùng ạ.",
+    "TalkNNpc_USen/B2_Ha/": "Jock. Người nói xưng tớ, gọi người chơi là cậu. Giọng thể thao, năng động.",
+    "TalkNNpc_USen/B3_Ko/": "Cranky. Người nói xưng bác hoặc lão già này, gọi người chơi là cháu hoặc nhóc. Không dùng tớ, cậu hay ạ.",
+    "TalkNNpc_USen/B4_Zk/": "Smug. Người nói xưng tôi, gọi người chơi là cậu.",
+    "TalkNNpc_USen/G1_Fu/": "Normal. Người nói xưng mình, gọi người chơi là bạn hoặc cậu.",
+    "TalkNNpc_USen/G2_Ge/": "Peppy. Người nói xưng tớ, gọi người chơi là cậu.",
+    "TalkNNpc_USen/G3_Ot/": "Snooty. Người nói xưng tôi, gọi người chơi là bạn hoặc cậu.",
+    "TalkNNpc_USen/G4_An/": "Sisterly. Người nói xưng chị, gọi người chơi là em, nhóc hoặc cậu."
+  },
+  "content_hints": {
+    "String_USen/": "Chuỗi tên hoặc nhãn: ưu tiên ngắn, nhất quán loại vật phẩm, biến thể và màu; không thêm lời thoại.",
+    "System_USen/": "Có thể là giao diện, hướng dẫn hoặc lựa chọn: phân biệt thao tác, trạng thái và câu hỏi; viết rõ, gọn.",
+    "Dialog_USen/": "Có thể là hộp thoại xác nhận hoặc lựa chọn: giữ rõ chấp nhận/hủy và ngữ khí.",
+    "Mail_USen/": "Có thể là thư: giữ người gửi, người nhận, sắc thái và lời chào theo nguồn.",
+    "TalkNNpc_USen/": "Có thể là hội thoại dân làng: xác định người nói/nghe, mục đích câu và vai theo ngữ cảnh; nhãn kề có thể là nhánh khác.",
+    "TalkSNpc_USen/": "Có thể là hội thoại NPC đặc biệt: xác định đúng nhân vật nói/nghe và đối chiếu ma trận xưng hô."
+  },
+  "style_checks": [
+    {
+      "prefix": "TalkNNpc_USen/B3_Ko/",
+      "forbidden_regex": "\\btớ\\b|\\bcậu\\b(?!\\s+(?:bé|nhóc|con|chủ|ấm|bạn|em|mợ|ruột|ấy|ta)\\b)|(?:^|\\s)ạ(?=$|[.!?,…])",
+      "message": "Giọng Cranky phải dùng bác-cháu, không dùng tớ, cậu hoặc ạ"
+    },
+    {
+      "prefix": "TalkNNpc_USen/G4_An/",
+      "forbidden_regex": "\\bnhóc cậu\\b",
+      "message": "Không dùng cụm lỗi 'nhóc cậu' ở nhóm Sisterly"
+    }
+  ]
+}

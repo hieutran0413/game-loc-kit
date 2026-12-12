@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "game-loc-kit"
+version = "0.1.0"
+description = "Reusable Nintendo Switch / MSBT+SARC+RSTC & AI-assisted Vietnamese localization toolkit extracted from AnimalCrossing_VietHoa"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+switch-binary = ["oead>=1.2"]
+
+[project.scripts]
+game-loc-kit = "game_loc_kit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

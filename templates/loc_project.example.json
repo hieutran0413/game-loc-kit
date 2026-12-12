@@ -1,0 +1,19 @@
+{
+  "project_name": "My Game Localization",
+  "title_id": "0100000000000000",
+  "game_version": "1.0.0",
+  "region": "USen",
+  "contract_path": "docs/design/TRANSLATION_STYLE_CONTRACT.md",
+  "ledger_path": "docs/quality/translation_review_ledger.json",
+  "persona_rules_path": "docs/design/persona_rules.json",
+  "qa_patterns_path": "docs/quality/qa_patterns.json",
+  "romfs_message_dir": "/path/to/extracted/RomFS/Message",
+  "rstc_path": "/path/to/extracted/RomFS/System/Resource/ResourceSizeTable.srsizetable",
+  "archive_glob": "*_USen.sarc.zs",
+  "rstc_prefix": "Message/",
+  "proxy_base": "https://generativelanguage.googleapis.com",
+  "models_pool": [
+    "gemini-2.5-flash-lite",
+    "gemini-2.5-flash"
+  ]
+}
